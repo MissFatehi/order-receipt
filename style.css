@@ -1,0 +1,54 @@
+
+.container {
+    width: 46rem;
+    height: 106.75rem;
+    background-color: hsl(0, 0%, 100%);
+    margin: 7.7rem 22rem;
+    border-radius: 1.1rem;
+    padding: 2.5rem;
+}
+*, *::after {
+    padding: 0;
+    margin: 15px;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Outfit";
+    font-weight: 400;
+    background-color: hsl(30, 49%, 84%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100svh;
+}
+.container {
+      display: block;
+    unicode-bidi: isolate;
+    width: 46rem;
+    height: 80%;
+    background-color: hsl(0, 0%, 100%);
+    margin: 7.7rem 22rem;
+    border-radius: 1.1rem;
+    padding: 2.5rem;}
+
+    img {
+        width: 100%;
+        border-radius: 0.5rem;
+        -webkit-border-radius: 0.5rem;
+        -moz-border-radius: 0.5rem;
+        -ms-border-radius: 0.5rem;
+        -o-border-radius: 0.5rem;
+}
+h3{
+        color: hsl(14, 45%, 36%);
+}
+
+span{font-weight: bold;}
+table td{
+    width: 300px;
+    height: 50px;
+    border-bottom: 1px rgb(201, 199, 199) solid;
+    color: hsl(14, 45%, 36%); }
